@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 330"><defs>
+<linearGradient id="p" x2="100%" y2="100%"><stop stop-color="#eeeaff"/><stop offset=".6" stop-color="#b6a2ff"/><stop offset="1" stop-color="#8669ed"/></linearGradient>
+<path id="plate" d="M29 84Q17 77 29 70L148 9Q160 3 172 9L291 70Q303 77 291 84L172 147Q160 153 148 147Z"/>
+<g id="layer" stroke="#5231b4"><use href="#plate" y="9" fill="#542ec0"/><use href="#plate" fill="url(#p)"/><g fill="#fff"><ellipse cx="45" cy="77" rx="5" ry="3"/><ellipse cx="275" cy="77" rx="5" ry="3"/><ellipse cx="160" cy="23" rx="5" ry="3"/><ellipse cx="160" cy="132" rx="5" ry="3"/></g></g>
+<pattern id="dot" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#cec6e6"/></pattern></defs>
+<rect width="320" height="330" fill="url(#dot)"/><use href="#layer" y="141"/><use href="#layer" y="85"/><use href="#layer" y="29"/>
+<path d="M45 106V218M275 106V218M160 161V273" stroke="#5835ba" stroke-dasharray="4 4"/>
+<g transform="matrix(1 .52 -1 .52 160 48)" stroke="#5932ba" stroke-width="1.5" fill="none"><path d="M32 8V103M42 8V103M54 8V103M66 8V103M78 8V103M8 32H103M8 42H103M8 54H103M8 66H103M8 78H103"/><rect x="21" y="21" width="68" height="68" fill="#382284"/><rect x="13" y="13" width="68" height="68" rx="5" fill="#241e32"/><text x="25" y="55" font-family="Arial" font-size="30" font-weight="bold" stroke="none" fill="#dafa89">DN</text></g></svg>

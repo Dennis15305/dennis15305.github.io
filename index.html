@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Denis Nikishin | Industrial Automation Engineer</title>
+<meta name="description" content="Denis Nikishin — industrial automation engineer working with PLCs, HMI, SCADA and production data. Explore the CBPL-RMMS case study.">
+<link rel="icon" href="assets/dn.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header id="home"><a class="logo" href="#home"><img src="assets/dn.svg" alt="">DN</a>
+<nav><a href="#skills"><span data-ru="Навыки">Skills</span></a><a href="#work"><span data-ru="Проекты">Work</span></a><a href="mailto:kin15305@gmail.com"><span data-ru="Контакты">Contact</span></a></nav>
+<div class="tools"><button id="en" aria-pressed="true">EN</button> / <button id="ru" aria-pressed="false">RU</button>
+<button id="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button></div></header>
+<main>
+<section class="hero">
+<small><span data-ru="Инженер АСУ ТП">Industrial Automation Engineer</span></small>
+<h1><span data-ru="Денис Никишин">Denis Nikishin</span></h1>
+<p><span data-ru="Проектирую электрические схемы, программирую ПЛК и разрабатываю ПО для сбора данных и подготовки производственных отчётов.">I design electrical schematics, program PLCs and build software that turns machine signals into production reports.</span></p>
+<a class="pill" href="mailto:kin15305@gmail.com"><span data-ru="Написать">Get in touch</span> ↗</a>
+<div class="chip"><img src="assets/chip.svg" alt=""></div>
+</section>
+<section class="xp"><small><span data-ru="Опыт">Experience</span></small><div class="num">2<b><span data-ru="года">years</span></b></div><span data-ru="В автоматизации">In industrial automation</span>
+<svg viewBox="0 0 260 80" aria-hidden="true"><path d="M0 54H37V15H80V54H114V15H154V54H190V15H228V54H260" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="154" cy="15" r="5" fill="currentColor"/></svg></section>
+<section id="toolkit"><small><span data-ru="Инструменты">Engineering toolkit</span></small>
+<div class="skill"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M8 9H32V32H8Z M13 4V9M20 4V9M27 4V9M13 32V37M20 32V37M27 32V37M13 15H27V26H13Z"/></svg><div><h2><span data-ru="Программирование ПЛК">PLC programming</span></h2>Modicon M241 · Structured Text · Modbus TCP/RTU</div></div>
+<div class="skill"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M3 6H37V29H3Z M20 29V35M11 35H29M8 19H14L18 12L23 23L26 17H32"/></svg><div><h2><span data-ru="Панели оператора и SCADA">Operator interfaces</span></h2>Weintek · EasyBuilder Pro · Siemens WinCC</div></div>
+<div class="skill"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M20 2L36 11V29L20 38L4 29V11Z M22 9L12 22H19L18 31L28 18H21Z"/></svg><div><h2><span data-ru="Электрические схемы">Electrical design</span></h2><span data-ru="AutoCAD Electrical · Датчики · Схемы подключения">AutoCAD Electrical · Sensors · Wiring diagrams</span></div></div>
+<div class="skill"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M12 11L3 20L12 29M28 11L37 20L28 29M24 5L16 35"/></svg><div><h2><span data-ru="ПО и базы данных">Software & data</span></h2>C# · .NET · SQL Server · SQLite</div></div>
+</section>
+<a class="card" id="featured" href="#cbpl-rmms"><small><span data-ru="Проект">Selected project</span></small><h2>CBPL-RMMS</h2><span data-ru="Учёт расхода бумаги по заказам">Paper consumption by production order</span>
+<svg viewBox="0 0 150 120" fill="none" stroke="#49317e" stroke-width="1.6" aria-hidden="true"><path d="M26 41L82 11A37 37 0 0 1 120 75L64 105M49 36L105 6M68 44L124 14M79 60L135 30M82 76L138 46"/><circle cx="45" cy="73" r="37" fill="#e6deff"/><circle cx="45" cy="73" r="13" fill="#ac91ff"/><circle cx="45" cy="73" r="28"/></svg></a>
+<a class="card git" href="https://github.com/Dennis15305"><small><span data-ru="Исходники">Source code</span></small><h2>GitHub</h2>@Dennis15305</a>
+<a class="card" id="contact" href="mailto:kin15305@gmail.com"><small><span data-ru="Контакты">Contact</span></small><h2><span data-ru="Написать">Let's talk</span></h2>kin15305@gmail.com</a>
+</main>
+<footer>© Denis Nikishin <span>PLC　/　HMI　/　SCADA</span></footer>
+<dialog aria-labelledby="title">
+<div class="bar"><small id="title"></small><a id="back" href="#work">← <span data-ru="Все проекты">All projects</span></a><button id="close" aria-label="Close">×</button></div>
+<div id="expertise" hidden>
+<h2><span data-ru="Инженерные навыки">Engineering skills</span></h2>
+<section><h3><span data-ru="Программирование ПЛК">PLC programming</span></h3><p><span data-ru="На Modicon M241 пишу логику на Structured Text. Обрабатываю импульсы энкодеров и раздельно считаю метраж рулонов, заказов и смен.">I use Structured Text on the Modicon M241 to count encoder pulses and track rolls, orders and shifts independently.</span></p><a href="https://github.com/Dennis15305/CBPL-RMMS/tree/main/03_PLC">Structured Text ↗</a></section>
+<section><h3><span data-ru="Панели и SCADA">HMI & SCADA</span></h3><p><span data-ru="Создаю экраны оператора в EasyBuilder Pro. Через VBScript связываю WinCC с SQL Server для отображения итогов текущей и прошлой смен.">I build operator screens in EasyBuilder Pro and connect WinCC to SQL Server with VBScript to show current and previous shift totals.</span></p><a href="https://github.com/Dennis15305/CBPL-RMMS/tree/main/05_SCADA">WinCC ↗</a></section>
+<section><h3><span data-ru="Электрические схемы">Electrical design</span></h3><p><span data-ru="В AutoCAD Electrical разрабатываю схемы подключения пяти раскатов и показываю путь сигнала от датчика до входа ПЛК.">I document signal paths from sensors to PLC inputs and draw connection diagrams for the five unwind stations in AutoCAD Electrical.</span></p><a href="https://github.com/Dennis15305/CBPL-RMMS/tree/main/02_Electrical">AutoCAD Electrical ↗</a></section>
+<section><h3><span data-ru="ПО и базы данных">Software & data</span></h3><p><span data-ru="Пишу службы на C#, которые опрашивают ПЛК по Modbus TCP и сохраняют производственные события в SQLite и SQL Server.">I develop C# services that read PLC data over Modbus TCP and store production events in SQLite and SQL Server.</span></p><a href="https://github.com/Dennis15305/CBPL-RMMS/tree/main/06_Server">C# / .NET ↗</a></section>
+</div>
+<div id="catalog" hidden>
+<h2><span data-ru="Проекты">Projects</span></h2>
+<a class="entry" href="#cbpl-rmms"><img src="assets/cover.jpg" alt=""><div><small>PLC · SCADA · SQL</small><h3>CBPL-RMMS</h3><p><span data-ru="Учёт расхода бумаги по заказам на пяти раскатах линии гофрокартона.">Tracking paper consumption across five unwind stations by production order.</span></p><b><span data-ru="Открыть проект">View project</span> →</b></div></a>
+</div>
+<div id="case" hidden>
+<h2><span data-ru="Сколько бумаги уходит на заказ?">How much paper goes into each order?</span></h2>
+<p><span data-ru="Одного рулона может хватить на несколько заказов, а в рамках одного заказа рулон может закончиться. Я разделил учёт рулонов и заказов, чтобы при склейке сохранялся расход бумаги по заказу.">A roll can span several orders, and a single order can require several rolls. I built separate counters for rolls and orders so operators can change rolls without losing track of material use.</span></p>
+<video controls playsinline preload="none" poster="assets/cover.jpg" src="assets/demo.mp4"></video>
+<h3><span data-ru="От энкодера до базы данных">From encoder to database</span></h3>
+<p><span data-ru="Пять энкодеров измеряют расход бумаги, шестой — выпуск картона. Когда оператор закрывает заказ на панели Weintek, Modicon M241 ставит шесть показаний в очередь. Сборщик на C# подтверждает получение после записи в SQL Server.">Five encoders track paper consumption. A sixth measures finished board. When the operator closes an order on the Weintek panel, the Modicon M241 queues all six readings. The C# collector confirms receipt after SQL Server commits the record.</span></p>
+<div class="photos"><img src="assets/plc.jpg" alt="Modicon M241"><img src="assets/weintek.jpg" alt="Weintek HMI"></div>
+<h3><span data-ru="Экран оператора в WinCC">Operator view in WinCC</span></h3>
+<a href="assets/WinCC.png"><img src="assets/WinCC.png" alt="WinCC"></a>
+<a class="pill" id="source" href="https://github.com/Dennis15305/CBPL-RMMS"><span data-ru="Код и схемы">Code and drawings</span> ↗</a>
+</div></dialog></body></html>
+
+
+
